@@ -1,12 +1,12 @@
 {
   "domain": "pstryk_live",
   "name": "Pstryk Live Consumption",
-  "codeowners": ["@YOUR_GITHUB_USER"],
+  "codeowners": ["@mebixgit"],
   "config_flow": true,
-  "documentation": "https://github.com/YOUR_GITHUB_USER/ha-pstryk-live",
+  "documentation": "https://github.com/mebixgit/ha-pstryk-live",
   "integration_type": "service",
   "iot_class": "cloud_polling",
-  "issue_tracker": "https://github.com/YOUR_GITHUB_USER/ha-pstryk-live/issues",
+  "issue_tracker": "https://github.com/mebixgit/ha-pstryk-live/issues",
   "requirements": [],
   "version": "1.0.0"
 }
