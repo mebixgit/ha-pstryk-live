@@ -1,0 +1,43 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Pstryk",
+        "description": "Wklej token API Pstryk (z aplikacji Pstryk, np. sk-...).",
+        "data": { "api_token": "Token API" }
+      },
+      "reauth_confirm": {
+        "title": "Ponowne uwierzytelnienie Pstryk",
+        "description": "Zapisany token API został odrzucony. Wklej nowy.",
+        "data": { "api_token": "Token API" }
+      }
+    },
+    "error": {
+      "invalid_auth": "Token API został odrzucony.",
+      "cannot_connect": "Brak połączenia z API Pstryk lub licznik nie ma aktywnej umowy."
+    },
+    "abort": {
+      "already_configured": "Ten token jest już skonfigurowany.",
+      "reauth_successful": "Ponowne uwierzytelnienie powiodło się."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opcje Pstryk",
+        "data": { "scan_interval": "Interwał odświeżania (sekundy)" }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "import_power": { "name": "Moc pobierana" },
+      "export_power": { "name": "Moc oddawana" },
+      "net_power": { "name": "Moc netto" },
+      "import_today": { "name": "Energia pobrana dziś" },
+      "export_today": { "name": "Energia oddana dziś" },
+      "cost_today": { "name": "Koszt dziś" },
+      "last_reading": { "name": "Ostatni odczyt" }
+    }
+  }
+}

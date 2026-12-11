@@ -1,0 +1,43 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Pstryk",
+        "description": "Paste your Pstryk API token (from the Pstryk app, e.g. sk-...).",
+        "data": { "api_token": "API token" }
+      },
+      "reauth_confirm": {
+        "title": "Re-authenticate Pstryk",
+        "description": "The stored Pstryk API token was rejected. Paste a new one.",
+        "data": { "api_token": "API token" }
+      }
+    },
+    "error": {
+      "invalid_auth": "The API token was rejected.",
+      "cannot_connect": "Could not reach the Pstryk API, or the meter has no active contract."
+    },
+    "abort": {
+      "already_configured": "This token is already configured.",
+      "reauth_successful": "Re-authentication successful."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Pstryk options",
+        "data": { "scan_interval": "Update interval (seconds)" }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "import_power": { "name": "Import power" },
+      "export_power": { "name": "Export power" },
+      "net_power": { "name": "Net power" },
+      "import_today": { "name": "Energy imported today" },
+      "export_today": { "name": "Energy exported today" },
+      "cost_today": { "name": "Cost today" },
+      "last_reading": { "name": "Last reading" }
+    }
+  }
+}
